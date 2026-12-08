@@ -13,8 +13,4 @@ export const routes: Routes = [
     path: 'tab5',
     loadComponent: () => import('./tab5/tab5.page').then((m) => m.Tab5Page),
   },
-  {
-    path: 'leaflet',
-    loadComponent: () => import('./leaflet-map/leaflet-map.component').then((m) => m.LeafletMapComponent),
-  },
 ];
